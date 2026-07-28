@@ -745,6 +745,13 @@ strong { font-weight: 600; color: var(--text); }
   letter-spacing: 0.01em;
 }
 [data-theme="dark"] .stat-label { color: rgba(10, 10, 10, 0.6); }
+.stats-disclaimer {
+  margin-top: 1.5rem;
+  font-size: 0.78rem;
+  font-style: italic;
+  color: rgba(245, 245, 247, 0.4);
+}
+[data-theme="dark"] .stats-disclaimer { color: rgba(10, 10, 10, 0.4); }
 
 /* ---------- Recursos ---------- */
 .resources {
@@ -805,37 +812,6 @@ strong { font-weight: 600; color: var(--text); }
   background: rgba(245, 158, 11, 0.12);
   padding: 0.25rem 0.55rem;
   border-radius: 999px;
-}
-.resource-badge-live {
-  color: var(--indigo-text);
-  background: rgba(99, 102, 241, 0.12);
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-}
-.resource-badge-live::before {
-  content: "";
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--indigo);
-  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18);
-}
-.resource-card-feature {
-  border-color: var(--border-strong);
-  box-shadow: var(--shadow-md);
-}
-.resource-card-link {
-  color: inherit;
-  text-decoration: none;
-  cursor: pointer;
-}
-.resource-card-link:hover {
-  border-color: var(--indigo);
-}
-.case-card-feature {
-  border-color: var(--border-strong);
-  box-shadow: var(--shadow-md);
 }
 .resource-title {
   font-size: 1.08rem;
@@ -1141,13 +1117,6 @@ strong { font-weight: 600; color: var(--text); }
   flex-wrap: wrap;
 }
 .footer-meta { font-style: italic; }
-.footer-meta a {
-  color: var(--text-muted);
-  text-decoration: underline;
-  text-underline-offset: 2px;
-  transition: color 0.2s ease;
-}
-.footer-meta a:hover { color: var(--text); }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 980px) {
